@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Jigsaw Puzzle Maker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+    <h1>🧩 Build Your Own Jigsaw Puzzle</h1>
+    
+    <div class="settings">
+        <label>Rows (세로 줄): <input type="number" id="input-rows" value="4" min="2" max="20"></label>
+        <label>Cols (가로 줄): <input type="number" id="input-cols" value="4" min="2" max="20"></label>
+        <button id="btn-apply-grid">Apply Grid (그리드 적용)</button>
+    </div>
+
+    <div class="controls">
+        <input type="file" id="imageLoader" accept="image/*">
+        <button id="btn-autocomplete">Auto Complete</button>
+        <button id="btn-save-piece">Save Current Piece</button>
+        <button id="btn-save-all-zip">Save All Pieces as ZIP</button>
+        <button id="btn-save-complete">Save Completed Puzzle</button>
+        <button id="btn-save-canvas">Save Current Canvas</button>
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="puzzleCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
